@@ -1,0 +1,6 @@
+name,iban
+published example,EG800002000156789012345180002
+written with spaces,EG80 0002 0001 5678 9012 3451 8000 2
+written in arabic digits,EG٨٠٠٠٠٢٠٠٠١٥٦٧٨٩٠١٢٣٤٥١٨٠٠٠٢
+one digit typed wrong,EG800002000156789012345180003
+one digit missing,EG80000200015678901234518000
